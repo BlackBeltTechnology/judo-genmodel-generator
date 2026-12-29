@@ -97,7 +97,7 @@ Key build plugins:
 - **xtend-maven-plugin** (v2.39.0) — compiles `.xtend` source files to Java
 - **tycho-maven-plugin** (v4.0.13) — drives the Eclipse/OSGi build
 - **flatten-maven-plugin** — resolves CI-friendly `${revision}` version placeholders
-- **jacoco-maven-plugin** (v0.8.12) — generates code coverage reports
+- **jacoco-maven-plugin** (v0.8.16) — generates code coverage reports
 
 ## Submitting Issues
 
