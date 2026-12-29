@@ -72,10 +72,10 @@ judo-genmodel-generator/
 ### Build & Quality
 - **Maven 3.9.4** (via `./mvnw` wrapper with JVM config in `.mvn/jvm.config`)
 - **Maven Surefire 3.5.1** — test execution
-- **JaCoCo 0.8.12** — code coverage reporting
+- **JaCoCo 0.8.16** — code coverage reporting
 - **SonarQube** (sonar-maven-plugin 3.9.1.2184) — static analysis
 - **Flatten Maven Plugin** — resolves CI-friendly `${revision}` version placeholders
-- **Lombok 1.18.34** — boilerplate reduction annotations
+- **Lombok 1.18.48** — boilerplate reduction annotations
 
 ## Build Commands
 
